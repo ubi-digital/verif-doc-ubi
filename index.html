@@ -4,121 +4,149 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Verifikasi Dokumen | Universitas Bakti Indonesia</title>
+  <meta name="description" content="Sistem Informasi Verifikasi Dokumen Universitas Bakti Indonesia">
+  <title>Verifikasi Dokumen - Universitas Bakti Indonesia</title>
 
   <style>
+    :root {
+      --primary: #087c70;
+      --dark: #07564e;
+      --light: #e9f5f2;
+      --background: #f5f8f7;
+      --text: #263a36;
+      --muted: #75847f;
+    }
+
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: Arial, sans-serif;
     }
 
     body {
-      background: #f5f8f7;
-      color: #24332f;
+      font-family: Arial, sans-serif;
+      background: var(--background);
+      color: var(--text);
     }
 
     header {
       background: white;
-      padding: 20px 8%;
+      padding: 18px 7%;
       display: flex;
       align-items: center;
-      gap: 15px;
-      box-shadow: 0 2px 10px #00000010;
+      gap: 14px;
+      box-shadow: 0 2px 12px #00000008;
     }
 
     .logo {
       width: 55px;
       height: 55px;
-      background: #e2f1ed;
       border-radius: 12px;
-      display: grid;
-      place-items: center;
-      color: #14796b;
-      font-size: 23px;
-      font-weight: bold;
+      background: var(--light);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 21px;
     }
 
-    header h2 {
-      color: #126f62;
-      font-size: 18px;
+    .brand h2 {
+      font-size: 17px;
+      color: var(--dark);
+      letter-spacing: .3px;
     }
 
-    header p {
+    .brand p {
+      color: var(--muted);
       font-size: 12px;
-      color: #71817c;
       margin-top: 5px;
     }
 
     .hero {
-      background: linear-gradient(135deg, #126f62, #209b83);
+      background: linear-gradient(130deg, #07564e, #119887);
       color: white;
-      padding: 75px 20px;
+      padding: 75px 20px 95px;
       text-align: center;
+    }
+
+    .hero .tag {
+      display: inline-block;
+      padding: 8px 15px;
+      background: #ffffff20;
+      border: 1px solid #ffffff40;
+      border-radius: 30px;
+      font-size: 12px;
+      margin-bottom: 20px;
     }
 
     .hero h1 {
-      font-size: 34px;
-      margin-bottom: 15px;
+      font-size: clamp(28px, 5vw, 42px);
+      margin-bottom: 16px;
     }
 
     .hero p {
-      max-width: 600px;
+      max-width: 620px;
       margin: auto;
-      line-height: 1.7;
-      color: #e2f5ef;
+      line-height: 1.8;
+      color: #e4f5f0;
+      font-size: 15px;
     }
 
-    .container {
-      max-width: 850px;
-      margin: -35px auto 50px;
+    main {
+      max-width: 900px;
       padding: 0 20px;
+      margin: -45px auto 55px;
     }
 
-    .search-card {
+    .search-box {
       background: white;
       padding: 35px;
-      border-radius: 16px;
-      box-shadow: 0 8px 30px #00000012;
+      border-radius: 17px;
+      box-shadow: 0 10px 35px #00000010;
       text-align: center;
     }
 
-    .search-card h2 {
-      color: #126f62;
-      margin-bottom: 12px;
+    .search-box h2 {
+      font-size: 22px;
+      color: var(--dark);
+      margin-bottom: 10px;
     }
 
-    .search-card p {
-      color: #71817c;
+    .search-box p {
+      color: var(--muted);
       font-size: 14px;
-      margin-bottom: 22px;
+      line-height: 1.7;
+      margin-bottom: 23px;
     }
 
-    .search-card input {
-      width: 100%;
-      padding: 15px;
-      border: 1px solid #d9e3df;
-      border-radius: 8px;
-      font-size: 15px;
-      outline-color: #209b83;
-      margin-bottom: 14px;
+    .search-form {
+      display: flex;
+      gap: 10px;
     }
 
-    .search-card button {
-      width: 100%;
+    .search-form input {
+      flex: 1;
+      min-width: 0;
       padding: 15px;
+      border: 1px solid #dce7e3;
+      border-radius: 9px;
+      font-size: 14px;
+      outline-color: var(--primary);
+    }
+
+    .search-form button {
+      padding: 15px 22px;
       border: none;
-      border-radius: 8px;
-      background: #14796b;
+      border-radius: 9px;
+      background: var(--primary);
       color: white;
-      font-size: 15px;
       font-weight: bold;
       cursor: pointer;
     }
 
-    .search-card button:hover {
-      background: #105e53;
+    .search-form button:hover {
+      background: var(--dark);
     }
 
     .features {
@@ -130,52 +158,82 @@
 
     .feature {
       background: white;
-      padding: 25px;
-      border-radius: 12px;
-      text-align: center;
       border: 1px solid #e8efec;
+      border-radius: 14px;
+      padding: 28px;
     }
 
-    .feature .symbol {
-      font-size: 30px;
-      margin-bottom: 12px;
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--light);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      font-size: 24px;
+      margin-bottom: 17px;
     }
 
     .feature h3 {
-      color: #126f62;
+      color: var(--dark);
+      margin-bottom: 9px;
       font-size: 17px;
-      margin-bottom: 8px;
     }
 
     .feature p {
-      color: #71817c;
+      color: var(--muted);
       font-size: 13px;
-      line-height: 1.6;
+      line-height: 1.7;
+    }
+
+    .notice {
+      background: #fff9e9;
+      border: 1px solid #f1e4bd;
+      padding: 17px;
+      border-radius: 10px;
+      margin-top: 25px;
+      color: #79632d;
+      font-size: 12px;
+      line-height: 1.7;
     }
 
     footer {
-      text-align: center;
-      padding: 25px;
-      color: #71817c;
-      font-size: 12px;
       background: white;
+      text-align: center;
+      padding: 28px 15px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
     }
 
-    @media (max-width: 600px) {
-      .hero h1 {
-        font-size: 27px;
+    @media(max-width: 600px) {
+      header {
+        padding: 15px 5%;
+      }
+
+      .brand h2 {
+        font-size: 14px;
+      }
+
+      .hero {
+        padding: 60px 20px 80px;
+      }
+
+      .search-box {
+        padding: 25px 18px;
+      }
+
+      .search-form {
+        flex-direction: column;
+      }
+
+      .search-form button {
+        width: 100%;
       }
 
       .features {
         grid-template-columns: 1fr;
-      }
-
-      .search-card {
-        padding: 25px 18px;
-      }
-
-      header {
-        padding: 15px 5%;
       }
     }
   </style>
@@ -185,77 +243,103 @@
 
   <header>
     <div class="logo">UBI</div>
-    <div>
+    <div class="brand">
       <h2>UNIVERSITAS BAKTI INDONESIA</h2>
-      <p>Sistem Informasi Digital</p>
+      <p>Sistem Informasi Verifikasi Dokumen</p>
     </div>
   </header>
 
   <section class="hero">
+    <div class="tag">LAYANAN INFORMASI DIGITAL UBI</div>
+
     <h1>Verifikasi Dokumen</h1>
+
     <p>
-      Selamat datang di Sistem Informasi Verifikasi
-      Dokumen Elektronik Universitas Bakti Indonesia.
-      Layanan informasi untuk memeriksa data dokumen
-      dan identitas penandatangan.
+      Selamat datang di layanan informasi verifikasi
+      dokumen elektronik Universitas Bakti Indonesia.
+      Periksa informasi dokumen dan identitas pejabat
+      penandatangan melalui sistem ini.
     </p>
   </section>
 
-  <main class="container">
+  <main>
 
-    <section class="search-card">
+    <section class="search-box">
       <h2>Periksa Dokumen Anda</h2>
+
       <p>
-        Masukkan nomor dokumen atau pindai QR Code
-        untuk melihat informasi dokumen.
+        Masukkan nomor dokumen untuk mencari informasi
+        dokumen yang telah terdaftar.
       </p>
 
-      <input
-        type="text"
-        placeholder="Masukkan nomor dokumen..."
-        disabled
-      >
+      <div class="search-form">
+        <input
+          type="text"
+          id="nomorDokumen"
+          placeholder="Contoh: 001/SK/UBI/XII/2026"
+        >
 
-      <button
-        type="button"
-        onclick="alert('Fitur verifikasi sedang dalam tahap pengembangan.')"
-      >
-        VERIFIKASI DOKUMEN
-      </button>
-
-      <p style="margin-top:15px; margin-bottom:0;">
-        Layanan verifikasi sedang dipersiapkan.
-      </p>
+        <button onclick="cariDokumen()">
+          Cari Dokumen
+        </button>
+      </div>
     </section>
 
     <section class="features">
 
       <div class="feature">
-        <div class="symbol">📄</div>
-        <h3>Verifikasi Dokumen</h3>
+        <div class="feature-icon">📄</div>
+        <h3>Informasi Dokumen</h3>
         <p>
-          Informasi dokumen elektronik
-          Universitas Bakti Indonesia.
+          Menampilkan informasi dokumen elektronik
+          yang telah terdaftar dalam sistem.
         </p>
       </div>
 
       <div class="feature">
-        <div class="symbol">👤</div>
-        <h3>Data Pejabat</h3>
+        <div class="feature-icon">👤</div>
+        <h3>Identitas Penandatangan</h3>
         <p>
-          Informasi identitas dan jabatan
-          pejabat penandatangan.
+          Menampilkan informasi pejabat yang
+          tercatat sebagai penandatangan dokumen.
         </p>
       </div>
 
     </section>
 
+    <div class="notice">
+      <strong>Informasi:</strong>
+      Sistem ini sedang dalam tahap pengembangan.
+      Informasi yang ditampilkan nantinya akan
+      disesuaikan dengan data dokumen resmi UBI.
+    </div>
+
   </main>
 
   <footer>
-    &copy; 2026 Universitas Bakti Indonesia.
-    Seluruh hak cipta dilindungi.
+    <strong>UNIVERSITAS BAKTI INDONESIA</strong>
+    <br>
+    Sistem Informasi Verifikasi Dokumen
+    <br>
+    &copy; 2026 Universitas Bakti Indonesia
   </footer>
+
+  <script>
+    function cariDokumen() {
+      const nomor = document
+        .getElementById("nomorDokumen")
+        .value.trim();
+
+      if (!nomor) {
+        alert("Silakan masukkan nomor dokumen.");
+        return;
+      }
+
+      alert(
+        "Fitur pencarian database akan diaktifkan pada tahap berikutnya."
+      );
+    }
+  </script>
 
 </body>
 </html>
